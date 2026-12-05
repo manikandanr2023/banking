@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="95480ea2-a85a-45b2-9b44-992725b6b99c" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <projects_view>
+          <tree_state>
+            <expand />
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/account/account" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/account (1)/account/src/main/java/com/bank/account/AccountApplication.java" root0="SKIP_HIGHLIGHTING" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.3738294017299015" />
+      <entry key="MS500" value="2.719605483216279" />
+      <entry key="S2" value="4.8479762597096645" />
+      <entry key="S5" value="8.748365965139582" />
+      <entry key="S10" value="15.868426501881844" />
+      <entry key="S30" value="34.36353051009947" />
+      <entry key="S60" value="54.89591291809477" />
+      <entry key="M2" value="93.10240819261301" />
+      <entry key="M5" value="196.68589379099387" />
+      <entry key="M10" value="292.6894012417142" />
+      <entry key="M15" value="341.45124724015125" />
+      <entry key="M30" value="403.75405535162866" />
+      <entry key="H1" value="441.80819936011875" />
+      <entry key="H2" value="463.0414489066855" />
+      <entry key="H4" value="474.29115067380235" />
+      <entry key="D1" value="484.0153504469667" />
+      <entry key="W1" value="485.71564858385614" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="5.791014705305556E-86" />
+      <entry key="S2" value="4.905560847072499E-22" />
+      <entry key="S5" value="2.99416318929748E-9" />
+      <entry key="S10" value="5.4718947260500874E-5" />
+      <entry key="S30" value="0.03796463636607876" />
+      <entry key="S60" value="0.19484515997601465" />
+      <entry key="M2" value="0.4414126866958113" />
+      <entry key="M5" value="0.7210044155958519" />
+      <entry key="M10" value="0.8491197887199735" />
+      <entry key="M15" value="0.8966975327699777" />
+      <entry key="M30" value="0.946941145356974" />
+      <entry key="H1" value="0.973109010007088" />
+      <entry key="H2" value="0.9864628781698203" />
+      <entry key="H4" value="0.9932083760066761" />
+      <entry key="D1" value="0.9988648461034751" />
+      <entry key="W1" value="0.9998377562098486" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.2614792702481794" />
+      <entry key="MS500" value="2.5867300113722114" />
+      <entry key="S2" value="4.794582094021013" />
+      <entry key="S5" value="8.71865761225773" />
+      <entry key="S10" value="15.847090225520793" />
+      <entry key="S30" value="34.38416888588877" />
+      <entry key="S60" value="55.07055263656679" />
+      <entry key="M2" value="93.52282166671327" />
+      <entry key="M5" value="197.38843620317706" />
+      <entry key="M10" value="293.52476046631153" />
+      <entry key="M15" value="342.3372204621685" />
+      <entry key="M30" value="404.6946324941994" />
+      <entry key="H1" value="442.7778173034908" />
+      <entry key="H2" value="464.0260795404051" />
+      <entry key="H4" value="475.283419889853" />
+      <entry key="D1" value="485.0140554414002" />
+      <entry key="W1" value="486.71546342097673" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MrQuTTrSfgmnbsomPWxQUHFSnd" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Manikandan/Downloads/Section2",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "vcs.log"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="Section2" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="Section2" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="95480ea2-a85a-45b2-9b44-992725b6b99c" name="Changes" comment="" />
+      <created>1796106428558</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796106428558</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
